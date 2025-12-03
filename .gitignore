@@ -69,6 +69,14 @@ instance/
 # Scrapy stuff:
 .scrapy
 
+# Scraped data output files
+result.json
+result.csv
+result.xml
+*.json
+*.csv
+*.xml
+
 # Sphinx documentation
 docs/_build/
 
